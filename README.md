@@ -94,3 +94,6 @@ As illustrated on [`how-it-works.html`](./how-it-works.html), the planned 6-stag
 - [`sample-data.js`](./sample-data.js) — Bilingual (English and Bangla) dictionary containing all UI copy, deck content, sample texts, and demo figures.
 - [`script.js`](./script.js) — Vanilla JavaScript application controller managing routing, simulated session guard, Braille lens, audio player, and accessibility features.
 - [`README.md`](./README.md) — Project documentation, sources, SDG 4.5 mapping, simulated features, and file inventory.
+
+## The AI used for UI
+### Google Antigravity
